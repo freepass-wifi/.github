@@ -1,15 +1,11 @@
 name: 기능 제안
-description: 새로운 기능이나 개선을 제안해 주세요.
-labels: [enhancement]
+type: Feature
 body:
   - type: textarea
     id: need
     attributes:
       label: 어떤 기능이 필요한가요?
-    validations:
-      required: true
   - type: textarea
     id: why
     attributes:
-      label: 왜 필요한가요?
-      description: 어떤 상황에서 불편했는지 적어 주세요.
+      label: 어떤 상황에서 필요한가요?

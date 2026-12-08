@@ -1,32 +1,18 @@
 name: 버그 제보
-description: 예상과 다르게 동작하는 것을 알려 주세요.
-labels: [bug]
+type: Bug
 body:
   - type: textarea
     id: what
     attributes:
       label: 무슨 일이 있었나요?
-      description: 어떤 동작을 기대했는지도 함께 적어 주세요.
-    validations:
-      required: true
+      placeholder: 매장에서 KT_starbucks에 연결했는데 인증 페이지가 그대로 떴습니다.
   - type: textarea
-    id: steps
+    id: diagnostics
     attributes:
-      label: 재현 방법
-      placeholder: |
-        1. ...
-        2. ...
-  - type: input
-    id: env
-    attributes:
-      label: 환경
-      description: 운영체제와 버전, 프로그램 버전을 적어 주세요.
-      placeholder: macOS 26.1, freepass-wifi 0.1.1
-    validations:
-      required: true
-  - type: textarea
-    id: logs
-    attributes:
-      label: 로그
-      description: MAC 주소, IP 주소 같은 개인정보는 지우고 붙여 주세요.
+      label: 진단 정보
+      description: |
+        터미널에서 아래 명령을 실행하고 출력을 그대로 붙여 주세요. 로그의 MAC 주소와 IP 주소는 가려져 있습니다.
+        ```
+        sw_vers -productVersion; brew list --versions freepass-wifi; freepass-wifi status; tail -n 30 "$(brew --prefix)/var/log/freepass-wifi.log"
+        ```
       render: text
