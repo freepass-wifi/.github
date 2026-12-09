@@ -12,8 +12,5 @@ body:
     attributes:
       label: 진단 정보
       description: |
-        터미널에서 아래 명령을 실행하고 출력을 그대로 붙여 주세요. 로그의 MAC 주소와 IP 주소는 가려져 있습니다.
-        ```
-        sw_vers -productVersion; brew list --versions freepass-wifi; freepass-wifi status; tail -n 30 "$(brew --prefix)/var/log/freepass-wifi.log"
-        ```
+        운영체제와 그 버전, freepass-wifi 버전, `freepass-wifi status`의 출력, 로그의 마지막 30줄을 붙여 주세요. 로그 위치는 운영체제별 저장소의 README에 있습니다. MAC 주소나 IP 주소가 보이면 가려 주세요.
       render: text
