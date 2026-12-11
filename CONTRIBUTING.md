@@ -6,6 +6,7 @@ freepass-wifi 조직의 저장소에 관심을 가져 주셔서 감사합니다.
 
 - 버그 제보와 제안은 해당 저장소의 이슈로 남겨 주세요. 보안 문제는 [보안 정책](SECURITY.md)에 따라 비공개로 알려 주세요.
 - 큰 변경은 pull request를 열기 전에 이슈에서 먼저 이야기해 주세요.
+- 운영체제 판을 만드는 분은 [freepass-wifi 기여 안내](https://github.com/freepass-wifi/freepass-wifi/blob/main/CONTRIBUTING.md)의 규칙, 릴리스 형식, 한 줄 설치 연결 형식을 따라 주세요.
 - 참여하시는 모든 분은 [행동 강령](CODE_OF_CONDUCT.md)을 지켜 주세요.
 
 ## Pull request
